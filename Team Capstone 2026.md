@@ -6,7 +6,7 @@
 |  |  |  | Needed Conditions for test. |  |
 | **Results Actual** |  |  | **Additional Notes** | **Complete Date: (  )** |  
 |  |  |  |  |  |  
-
+<br>
 
 | Test Case(TC) ID:  TC 02  |  |  | Feature Area: Create Multiple Events |  |
 | :---: | ----- | ----- | ----- | :---: |
@@ -14,7 +14,7 @@
 | Create 3 valid events with different dates |  |  | None | All 3 appear in list; counts and fields match inputs  |
 | **Results Actual** |  |  | **Additional Notes** | **Complete Date: (  )** |
 |  |  |  |  |  |  
-
+<br>
 
 | Test Case(TC) ID:  TC 03  |  |  | Feature Area: View Event Details |  |
 | :---: | ----- | ----- | ----- | :---: |
