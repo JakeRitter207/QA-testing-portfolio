@@ -1,4 +1,4 @@
-This repository contains manual QA test case examples created from my Capstone project proposal during my Associate degree in Computer Coding.
+##This repository contains manual QA test case examples created from my Capstone project proposal during my Associate degree in Computer Coding.
 
 The original Capstone project focused on designing a desktop-based catering inquiry and reservation management application intended for small catering and restaurant businesses. The goal was to create a streamlined, form-based workflow that reflected real-world conversational intake and operational needs while reducing opportunities for user error and workflow breakdowns.
 
@@ -24,7 +24,7 @@ The included test cases were designed to evaluate:
 - Workflow consistency
 - Data integrity protections
 
-## Technologies Referenced
+Technologies Referenced
 - C#
 - WinForms
 - JSON
